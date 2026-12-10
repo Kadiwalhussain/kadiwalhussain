@@ -1,306 +1,89 @@
-<div align="center">
+<picture>
+  <source media="(max-width: 560px)" srcset="./assets/signal-mobile.svg">
+  <img src="./assets/signal.svg" width="100%" alt="Muhammad Hussain Kadiwal, full-stack developer in India. An animated signal travels across a wireframe landscape.">
+</picture>
 
-<!-- HERO SECTION -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=200&section=header&text=Muhammad%20Hussain%20Kadiwal&fontSize=45&fontColor=fff&animation=fadeIn&fontAlignY=35"/>
+[Email me](mailto:hussainkadiwal100@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-hussain-kadiwal-6026b9261) · [Tech blog](https://credential-dumping.blogspot.com/) · [X](https://twitter.com/kadiwal_hussain)
 
-<!-- TYPING EFFECT -->
-<h1 align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=35&duration=3000&pause=1000&color=0D1117&background=FFFFFF&center=true&vCenter=true&multiline=true&width=700&height=120&lines=Full-Stack+Developer;Python+%26+Web+Enthusiast;Cybersecurity+Researcher" alt="Typing SVG" />
-  </a>
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">
-</h1>
+## Tech stack
 
-<!-- BADGES -->
-<p align="center">
-  <img src="https://img.shields.io/badge/💻-Full--Stack%20Developer-4A90E2?style=for-the-badge&logo=code&logoColor=white&labelColor=1a1a1a">
-  <img src="https://img.shields.io/badge/🐍-Python%20Developer-FFD43B?style=for-the-badge&logo=python&logoColor=white&labelColor=1a1a1a">
-  <img src="https://img.shields.io/badge/🔐-Security%20Enthusiast-FF6B35?style=for-the-badge&logo=shield&logoColor=white&labelColor=1a1a1a">
-  <img src="https://img.shields.io/badge/🌍-India-00D26A?style=for-the-badge&logo=location&logoColor=white&labelColor=1a1a1a">
-</p>
-
-<!-- STATS -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Kadiwalhussain&label=Profile%20Views&color=58A6FF&style=for-the-badge&labelColor=1a1a1a" alt="visitor counter"/>
-  <img src="https://img.shields.io/github/followers/Kadiwalhussain?style=for-the-badge&color=4A90E2&label=Followers&labelColor=1a1a1a" alt="followers"/>
-  <img src="https://img.shields.io/github/stars/Kadiwalhussain?style=for-the-badge&color=FFD43B&label=Stars&labelColor=1a1a1a" alt="stars"/>
-</p>
-
-</div>
-
----
-
-## 👋 About Me
-
-<img align="right" src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" alt="Coding" width="300" height="250">
-
-I'm a **Full-Stack Developer** passionate about building innovative solutions and solving complex problems. My journey in technology is driven by continuous learning and the desire to create applications that make a difference.
-
-**What I Do:**
-- 🚀 Build scalable full-stack web applications
-- 🐍 Develop Python automation tools and scripts
-- 🔐 Research cybersecurity and ethical hacking
-- 💻 Write clean, maintainable, and secure code
-
-**Current Focus:**
-- Advanced Python & Django development
-- Internet Programming & Web Protocols
-- System Design & Architecture
-- Cloud Computing (AWS)
-
-**Let's Connect:** [hussainkadiwal100@gmail.com](mailto:hussainkadiwal100@gmail.com)
-
-<br clear="both" />
-
----
-
-## 🛠️ Tech Stack
-
-### Programming Languages
-
-<table>
-<tr>
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/python-icon.svg" alt="Python" width="60" height="60" />
-<br><strong>Python</strong>
-<br><sub>Advanced</sub>
-</td>
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/java-icon.svg" alt="Java" width="60" height="60" />
-<br><strong>Java</strong>
-<br><sub>Proficient</sub>
-</td>
-<td align="center" width="120">
-<img src="https://techstack-generator.vercel.app/js-icon.svg" alt="JavaScript" width="60" height="60" />
-<br><strong>JavaScript</strong>
-<br><sub>Proficient</sub>
-</td>
-<td align="center" width="120">
-<img src="https://cdn.worldvectorlogo.com/logos/c-1.svg" alt="C" width="60" height="60" />
-<br><strong>C/C++</strong>
-<br><sub>Intermediate</sub>
-</td>
-</tr>
-</table>
-
-### Web Development
-
-<table>
-<tr>
-<td align="center" width="100">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="50" height="50" />
-<br><strong>HTML5</strong>
-</td>
-<td align="center" width="100">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="50" height="50" />
-<br><strong>CSS3</strong>
-</td>
-<td align="center" width="100">
-<img src="https://techstack-generator.vercel.app/react-icon.svg" alt="React" width="50" height="50" />
-<br><strong>React</strong>
-</td>
-<td align="center" width="100">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="Node.js" width="50" height="50" />
-<br><strong>Node.js</strong>
-</td>
-<td align="center" width="100">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain-wordmark.svg" alt="Django" width="50" height="50" />
-<br><strong>Django</strong>
-</td>
-<td align="center" width="100">
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="Express" width="50" height="50" />
-<br><strong>Express</strong>
-</td>
-</tr>
-</table>
-
-### Tools & Technologies
-
-<table>
-<tr>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=git" width="50" height="50" alt="Git" />
-<br><strong>Git</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=docker" width="50" height="50" alt="Docker" />
-<br><strong>Docker</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=linux" width="50" height="50" alt="Linux" />
-<br><strong>Linux</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=mysql" width="50" height="50" alt="MySQL" />
-<br><strong>MySQL</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=mongodb" width="50" height="50" alt="MongoDB" />
-<br><strong>MongoDB</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=postgres" width="50" height="50" alt="PostgreSQL" />
-<br><strong>PostgreSQL</strong>
-</td>
-</tr>
-<tr>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=aws" width="50" height="50" alt="AWS" />
-<br><strong>AWS</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=vscode" width="50" height="50" alt="VS Code" />
-<br><strong>VS Code</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=postman" width="50" height="50" alt="Postman" />
-<br><strong>Postman</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=redis" width="50" height="50" alt="Redis" />
-<br><strong>Redis</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=nginx" width="50" height="50" alt="Nginx" />
-<br><strong>Nginx</strong>
-</td>
-<td align="center" width="100">
-<img src="https://skillicons.dev/icons?i=figma" width="50" height="50" alt="Figma" />
-<br><strong>Figma</strong>
-</td>
-</tr>
-</table>
-
----
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-### 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Kadiwalhussain&theme=tokyo-night&hide_border=true&area=true&height=300" alt="Contribution Graph" />
-</p>
-
-### 📊 GitHub Profile Summary
-
-<table>
-<tr>
-<td align="center">
-  
-**📦 Public Repositories**
-<br>
-<a href="https://github.com/Kadiwalhussain?tab=repositories">
-  <img src="https://img.shields.io/badge/Repos-Available-4A90E2?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a" />
-</a>
-
-</td>
-<td align="center">
-
-**💻 Languages Used**
-<br>
-<strong>Python</strong> • <strong>JavaScript</strong> • <strong>Java</strong>
-<br>
-<strong>C/C++</strong> • <strong>HTML/CSS</strong>
-
-</td>
-<td align="center">
-
-**🔧 Technologies**
-<br>
-<strong>React</strong> • <strong>Django</strong> • <strong>Node.js</strong>
-<br>
-<strong>MySQL</strong> • <strong>MongoDB</strong>
-
-</td>
-</tr>
-</table>
-
-### 🎯 Recent Activity
-
-- 🔨 Building full-stack web applications
-- 🐍 Developing Python automation tools
-- 🔐 Researching cybersecurity practices
-- 📚 Learning advanced system design
-
-</div>
-
----
-
-## 💼 Currently Working On
-
-- **🌐 Full-Stack Web Application** - Building modern web apps with React & Django
-- **🐍 Python Automation Suite** - Creating automation scripts and tools
-- **🔐 Security Research** - Exploring penetration testing and network security
-- **📚 Learning** - Advanced Python, Internet Programming, System Design
-
----
-
-## 🎯 Skills & Expertise
-
-### Core Competencies
-
-**Programming Languages:**
-- Python (Advanced) - Django, Flask, Automation, Web Scraping
-- JavaScript (Proficient) - React, Node.js, Express.js
-- Java (Proficient) - Object-Oriented Programming, Spring Framework
-- C/C++ (Intermediate) - System Programming, Algorithms
-
-**Web Development:**
-- **Frontend:** React, HTML5, CSS3, JavaScript, Responsive Design
-- **Backend:** Node.js, Django, Express.js, RESTful APIs
-- **Database:** MySQL, MongoDB, PostgreSQL, Database Design
-
-**DevOps & Tools:**
-- Version Control: Git, GitHub
-- Containerization: Docker
-- Cloud: AWS (Learning)
-- Testing: Postman, Unit Testing
-- IDE: VS Code, IntelliJ IDEA
-
-**Security:**
-- Ethical Hacking & Penetration Testing
-- Network Security & Vulnerability Assessment
-- Kali Linux
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
+### AI & retrieval
 
 <p>
-<a href="mailto:hussainkadiwal100@gmail.com">
-  <img src="https://img.shields.io/badge/📧-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a1a" />
-</a>
-<a href="https://www.linkedin.com/in/muhammad-hussain-kadiwal-6026b9261">
-  <img src="https://img.shields.io/badge/💼-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1a1a1a" />
-</a>
-<a href="https://twitter.com/kadiwal_hussain">
-  <img src="https://img.shields.io/badge/🐦-Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white&labelColor=1a1a1a" />
-</a>
-<a href="https://credential-dumping.blogspot.com/">
-  <img src="https://img.shields.io/badge/📝-Tech%20Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white&labelColor=1a1a1a" />
-</a>
-<a href="https://github.com/Kadiwalhussain">
-  <img src="https://img.shields.io/badge/💻-GitHub-181717?style=for-the-badge&logo=github&logoColor=white&labelColor=1a1a1a" />
-</a>
+  <a href="https://github.com/Kadiwalhussain/LangChain"><img src="./assets/stack/langchain.svg" width="102" alt="LangChain"></a>
+  <a href="https://github.com/Kadiwalhussain/Langgraph"><img src="./assets/stack/langgraph.svg" width="102" alt="LangGraph"></a>
+  <a href="https://github.com/Kadiwalhussain/VideoSearch/blob/main/src/qa/chatRag.ts"><img src="./assets/stack/rag.svg" width="102" alt="RAG"></a>
+  <img src="./assets/stack/huggingface.svg" width="102" alt="Hugging Face">
+  <img src="./assets/stack/chroma.svg" width="102" alt="Chroma">
+  <img src="./assets/stack/ollama.svg" width="102" alt="Ollama">
 </p>
 
-</div>
+### Languages
 
----
+<p>
+  <img src="./assets/stack/python.svg" width="102" alt="Python">
+  <img src="./assets/stack/typescript.svg" width="102" alt="TypeScript">
+  <img src="./assets/stack/javascript.svg" width="102" alt="JavaScript">
+  <img src="./assets/stack/java.svg" width="102" alt="Java">
+  <img src="./assets/stack/cplusplus.svg" width="102" alt="C++">
+  <img src="./assets/stack/kotlin.svg" width="102" alt="Kotlin">
+  <img src="./assets/stack/swift.svg" width="102" alt="Swift">
+</p>
 
-<div align="center">
+### Web & mobile
 
-### 🎉 Thank You for Visiting!
+<p>
+  <img src="./assets/stack/react.svg" width="102" alt="React">
+  <img src="./assets/stack/nextjs.svg" width="102" alt="Next.js">
+  <img src="./assets/stack/nodejs.svg" width="102" alt="Node.js">
+  <img src="./assets/stack/django.svg" width="102" alt="Django">
+  <img src="./assets/stack/flask.svg" width="102" alt="Flask">
+  <img src="./assets/stack/express.svg" width="102" alt="Express">
+  <img src="./assets/stack/spring.svg" width="102" alt="Spring">
+  <img src="./assets/stack/android.svg" width="102" alt="Android">
+  <img src="./assets/stack/html5.svg" width="102" alt="HTML5">
+  <img src="./assets/stack/css3.svg" width="102" alt="CSS3">
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=0,2,2,5,30&height=120&section=footer&animation=fadeIn&fontSize=38"/>
+### Data & infrastructure
 
-**✨ "Code with passion, learn with curiosity, build with purpose!" ✨**
+<p>
+  <img src="./assets/stack/postgresql.svg" width="102" alt="PostgreSQL">
+  <img src="./assets/stack/mysql.svg" width="102" alt="MySQL">
+  <img src="./assets/stack/mongodb.svg" width="102" alt="MongoDB">
+  <img src="./assets/stack/redis.svg" width="102" alt="Redis">
+  <img src="./assets/stack/cloudflare.svg" width="102" alt="Cloudflare R2">
+  <img src="./assets/stack/docker.svg" width="102" alt="Docker">
+  <img src="./assets/stack/linux.svg" width="102" alt="Linux">
+  <img src="./assets/stack/nginx.svg" width="102" alt="Nginx">
+</p>
 
-*Last updated: January 2025 | Crafted with ❤️*
+### Developer tools
 
-</div>
+<p>
+  <img src="./assets/stack/git.svg" width="102" alt="Git">
+  <img src="./assets/stack/github.svg" width="102" alt="GitHub">
+  <img src="./assets/stack/vscode.svg" width="102" alt="VS Code">
+  <img src="./assets/stack/intellij.svg" width="102" alt="IntelliJ IDEA">
+  <img src="./assets/stack/postman.svg" width="102" alt="Postman">
+  <img src="./assets/stack/figma.svg" width="102" alt="Figma">
+</p>
+
+## Projects
+
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 560px)" srcset="./assets/stack-still-mobile.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/stack-still.png">
+  <source media="(max-width: 560px)" srcset="./assets/stack-motion-mobile.gif">
+  <img src="./assets/stack-motion.gif" width="100%" alt="Engineering notes. WifiAR maps Wi-Fi coverage, QuickDrop shares files through expiring links, and VideoSearch finds timestamps in video captions.">
+</picture>
+
+<p>
+  <a href="https://github.com/Kadiwalhussain/WifiAR"><img width="255" src="./assets/wifiar.svg" alt="WifiAR repository, built with Kotlin and ARCore"></a>
+  <a href="https://github.com/Kadiwalhussain/QuickDrop"><img width="255" src="./assets/quickdrop.svg" alt="QuickDrop repository, built with Next.js and Redis"></a>
+  <a href="https://github.com/Kadiwalhussain/VideoSearch"><img width="255" src="./assets/videosearch.svg" alt="VideoSearch repository, a Chrome extension and React app"></a>
+</p>
+
+## GitHub activity
+
+<a href="https://github.com/Kadiwalhussain#year-list-container"><img src="./assets/activity.svg" width="100%" alt="509 GitHub contributions in the year through December 10, 2026. Open the current contribution calendar."></a>
