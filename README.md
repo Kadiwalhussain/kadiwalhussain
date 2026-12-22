@@ -5,6 +5,11 @@
 
 [Email me](mailto:hussainkadiwal100@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-hussain-kadiwal-6026b9261) · [Tech blog](https://credential-dumping.blogspot.com/) · [X](https://twitter.com/kadiwal_hussain)
 
+## Activity Orbit
+
+[Explore recent public activity](https://kadiwalhussain.github.io/kadiwalhussain/) — refreshes every five minutes while open.
+
+
 ## Tech stack
 
 ### AI & retrieval
