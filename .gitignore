@@ -30,3 +30,6 @@ env/
 # Output directory (keep structure but ignore generated files)
 output/*.svg
 !output/.gitkeep
+
+!output/github-contribution-grid-snake.svg
+!output/github-contribution-grid-snake-dark.svg
