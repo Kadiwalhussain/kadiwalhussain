@@ -86,4 +86,4 @@
 
 ## GitHub activity
 
-<a href="https://github.com/Kadiwalhussain#year-list-container"><img src="./assets/activity.svg" width="100%" alt="509 GitHub contributions in the year through December 10, 2026. Open the current contribution calendar."></a>
+<a href="https://github.com/Kadiwalhussain#year-list-container"><img src="./output/github-contribution-grid-snake.svg" width="100%" alt="Animated snake eating GitHub contribution squares. Open the current contribution calendar."></a>
