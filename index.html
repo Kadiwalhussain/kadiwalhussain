@@ -1,0 +1,543 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Activity Orbit — recent public GitHub events for Kadiwalhussain.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; connect-src https://api.github.com/users/Kadiwalhussain/events/public; img-src data:; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Activity Orbit · Kadiwalhussain</title>
+<style>
+:root{color-scheme:dark;--bg:#080d1b;--panel:#0e1527;--line:#273451;--text:#edf0ff;--muted:#a8b4d1;--lilac:#bda5ff;--lime:#d7fa85;--cyan:#85d9ee;--amber:#ffcd91;--pink:#f2a8d1;--err:#ffb3b3;--radius:18px;--mono:ui-monospace,SFMono-Regular,Consolas,"Liberation Mono",monospace;--sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(ellipse at 24% 0%,#17213d 0,transparent 48%),var(--bg);color:var(--text);font:15px/1.55 var(--sans);min-width:0}
+button{font:inherit;color:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--lime);outline-offset:4px}
+button:disabled{opacity:.56;cursor:not-allowed}
+::selection{background:var(--lilac);color:#101326}
+a{color:var(--lilac)}
+.skip{position:absolute;left:12px;top:-60px;padding:10px 14px;z-index:20;background:var(--lime);color:#101326;border-radius:6px}
+.skip:focus{top:12px}
+.shell{max-width:1440px;margin:auto;padding:38px clamp(16px,4vw,60px) 24px}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:25px}
+.brand{display:flex;gap:14px;align-items:center;min-width:0}
+.brand-mark{width:54px;height:54px;flex:0 0 54px;border:1px solid #806cbb;border-radius:50%;position:relative;display:grid;place-items:center;background:#111a30}
+.brand-mark:before{content:"";width:34px;height:14px;border:1px solid var(--lilac);border-radius:50%;transform:rotate(-40deg);position:absolute}
+.brand-mark:after{content:"";width:10px;height:10px;background:var(--lime);border-radius:50%;box-shadow:0 0 17px #d7fa85a0}
+h1{font-size:clamp(28px,4.6vw,47px);font-weight:720;letter-spacing:-.055em;line-height:1.02;margin:0 0 6px}
+.subtitle{font-size:14px;color:var(--muted);margin:0}
+.handle{color:var(--lilac);font-family:var(--mono);font-weight:650}
+.header-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;align-items:center}
+.control{border:1px solid var(--line);border-radius:9px;background:#151e34;min-height:44px;padding:9px 13px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-weight:650;white-space:nowrap;font-size:13px}
+.control:hover:not(:disabled){border-color:#bbabec;background:#1c2943}
+.control.primary{color:#152014;background:var(--lime);border-color:var(--lime)}
+.control.primary:hover:not(:disabled){background:#e7ffb1}
+.control .icon{font-size:17px;line-height:1}
+.statusbar{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr) minmax(0,1fr);gap:0;border:1px solid var(--line);background:#10192b;border-radius:12px;margin-bottom:18px}
+.status-cell{padding:15px 19px;min-width:0}
+.status-cell+.status-cell{border-left:1px solid var(--line)}
+.k{display:block;font-size:12px;font-weight:600;color:var(--muted);margin-bottom:4px}
+.v{font-size:13px;font-weight:650;line-height:1.4;overflow-wrap:anywhere}
+.status-cell .status-text{display:flex;align-items:baseline;gap:8px;line-height:1.45}
+.status-dot{width:9px;height:9px;flex:0 0 9px;border-radius:50%;background:var(--lilac);display:inline-block;align-self:center}
+.status-dot[data-state=success],.status-dot[data-state=empty]{background:var(--lime)}
+.status-dot[data-state=offline],.status-dot[data-state=rate],.status-dot[data-state=error]{background:var(--amber)}
+#state-detail{display:block;font-size:12px;color:var(--muted);margin:5px 0 0 17px;line-height:1.45}
+#last-check,#next-check{font-family:var(--mono);font-weight:500;font-variant-numeric:tabular-nums;font-size:12px}
+.layout{display:grid;grid-template-columns:minmax(0,1.36fr) minmax(320px,.84fr);gap:18px;align-items:start}
+.region{border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);min-width:0;overflow:hidden}
+.region-head{padding:22px 24px 0;display:flex;justify-content:space-between;gap:14px;align-items:flex-start}
+h2{margin:0;color:var(--text);font-size:20px;line-height:1.15;letter-spacing:-.025em;font-weight:700}
+.section-note{color:var(--muted);font-size:13px;margin:7px 0 0;max-width:58ch}
+.chart-panel{position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 49%,#172746 0,#0e182d 49%,#0d1527 80%)}
+.chart-panel:before{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#8297c31e 1px,transparent 1px);background-size:21px 21px;mask-image:radial-gradient(ellipse at center,#000 10%,transparent 76%)}
+.figure{margin:0;position:relative;padding:0 20px 22px}
+.stage{position:relative;aspect-ratio:1/1;width:100%;max-width:665px;margin:0 auto;isolation:isolate;overflow:hidden}
+.axis{position:absolute;inset:9%;pointer-events:none}
+.axis:before,.axis:after{content:"";position:absolute;background:linear-gradient(90deg,transparent,#42547785,transparent)}
+.axis:before{left:0;right:0;top:50%;height:1px}
+.axis:after{top:0;bottom:0;left:50%;width:1px;background:linear-gradient(0deg,transparent,#42547785,transparent)}
+.ring{pointer-events:none;position:absolute;left:50%;top:50%;border:1px solid #465c82a0;border-radius:50%;transform:translate(-50%,-50%);aspect-ratio:1}
+.ring.outer{width:82%;border-style:dashed}
+.ring.mid{width:61%}
+.ring.inner{width:40%;border-color:#7c74ac9e}
+.ring.ghost{width:92%;border-color:#23355485;border-style:dotted}
+.sweep{pointer-events:none;position:absolute;inset:9%;border-radius:50%;background:conic-gradient(from 0deg,transparent 0deg 326deg,#bda5ff15 350deg,#d7fa851e 359deg,transparent 360deg);animation:scan 23s linear infinite;opacity:.95;mask-image:radial-gradient(circle,transparent 13%,#000 16%,#000 99%,transparent 100%);z-index:0}
+.sweep:after{content:"";position:absolute;left:50%;bottom:50%;width:1px;height:50%;background:linear-gradient(to top,transparent,#d7fa8550)}
+@keyframes scan{to{transform:rotate(360deg)}}
+.stage[data-motion=off] .sweep{animation:none;opacity:0}
+.core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:29%;max-width:155px;aspect-ratio:1;border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;flex-direction:column;z-index:1;border:1px solid #52648e;background:radial-gradient(circle,#263958,#15223a 68%);box-shadow:0 0 42px #8498ed1d,inset 0 0 24px #8c91e015;pointer-events:none}
+.core-value{font-size:clamp(18px,5.2vw,48px);font-weight:750;letter-spacing:-.07em;line-height:1.03;color:var(--lime);font-variant-numeric:tabular-nums}
+.core-label{font-size:clamp(10px,1.3vw,12px);font-weight:600;color:#d0d9f1;text-align:center;line-height:1.2;margin-top:4px;padding:0 4px}
+.orbit-markers{position:absolute;inset:0;z-index:3}
+.marker{position:absolute;transform:translate(-50%,-50%);height:clamp(31px,5.1vw,42px);width:clamp(31px,5.1vw,42px);border:0;padding:0;background:transparent;cursor:pointer;border-radius:50%;display:grid;place-items:center;touch-action:manipulation}
+.marker:before{content:"";position:absolute;inset:3px;border:1px solid var(--event-color);border-radius:50%;background:color-mix(in srgb,var(--event-color) 16%,#101a30);box-shadow:0 0 11px color-mix(in srgb,var(--event-color) 31%,transparent);transition:transform .17s ease,box-shadow .17s ease}
+.marker:hover:before,.marker:focus-visible:before{transform:scale(1.13);box-shadow:0 0 18px var(--event-color)}
+.marker:focus-visible{outline-offset:1px;z-index:5}
+.marker[aria-pressed=true]:before{background:var(--event-color);box-shadow:0 0 0 4px #101a30,0 0 0 6px var(--event-color),0 0 25px color-mix(in srgb,var(--event-color) 65%,transparent);transform:scale(1.02)}
+.marker[aria-pressed=true]{z-index:4}
+.marker-glyph{position:relative;font:750 clamp(12px,2.05vw,17px)/1 var(--mono);color:var(--event-color);user-select:none}
+.marker[aria-pressed=true] .marker-glyph{color:#101526}
+.figure-info{display:flex;align-items:center;justify-content:space-between;gap:12px;border-top:1px solid #263653;padding:15px 3px 0;margin-top:-8px;font-size:12px;color:var(--muted)}
+.depth-key{display:flex;gap:7px;align-items:center;font-weight:650;color:#d7def4}
+.depth-key i{display:inline-block;width:9px;height:9px;border-radius:50%;border:1px solid var(--lilac)}
+.depth-key i:nth-child(2){width:13px;height:13px;border-color:#8493b8}
+.depth-key i:nth-child(3){width:17px;height:17px;border-color:#65789e;border-style:dashed}
+.legend{padding:16px 24px 20px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;align-items:center;gap:9px 17px;background:#0e172a}
+.legend-title{font-size:12px;font-weight:650;color:var(--muted);margin-right:4px}
+.legend-item{display:inline-flex;align-items:center;gap:6px;font-size:12px;color:#d2daee}
+.legend-dot{height:19px;min-width:19px;border:1px solid var(--event-color);border-radius:50%;display:grid;place-items:center;color:var(--event-color);font:700 11px/1 var(--mono)}
+.code{--event-color:var(--lime)}
+.review{--event-color:var(--lilac)}
+.issue{--event-color:var(--pink)}
+.create{--event-color:var(--cyan)}
+.other{--event-color:var(--amber)}
+.inspector{display:flex;flex-direction:column}
+.selected{padding:21px 24px 19px;border-bottom:1px solid var(--line)}
+.selected-kicker{font-size:12px;color:var(--muted);font-weight:650;margin:0 0 10px}
+.selected-name{font-weight:670;font-size:clamp(18px,2.3vw,24px);line-height:1.22;letter-spacing:-.025em;overflow-wrap:anywhere;margin:0 0 16px}
+.selected-fields{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:17px;margin:0}
+.selected-fields dt{color:var(--muted);font-size:12px;margin-bottom:5px}
+.selected-fields dd{margin:0;font-size:13px;font-weight:650;overflow-wrap:anywhere}
+.raw-type{display:block;font:11px/1.4 var(--mono);color:var(--muted);margin-top:4px;overflow-wrap:anywhere}
+#selected-category{display:inline-flex;gap:6px;align-items:center;line-height:1.35}
+#selected-category .legend-dot{flex:none}
+#selected-time{display:block;line-height:1.4}
+.list-head{display:flex;justify-content:space-between;align-items:center;padding:19px 24px 13px;gap:12px}
+.list-head h2{font-size:17px}
+.count-label{color:var(--muted);font-family:var(--mono);font-size:12px;white-space:nowrap}
+.event-list{list-style:none;padding:0 12px 12px;margin:0;max-height:460px;overflow:auto;scrollbar-color:#566789 #0e1527}
+.event-list li+li{margin-top:4px}
+.event-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;text-align:left;gap:12px;width:100%;min-height:64px;border:1px solid transparent;border-radius:9px;padding:11px 11px;background:transparent;cursor:pointer;transition:background .16s ease,border-color .16s ease}
+.event-row:hover{background:#18243c;border-color:#344466}
+.event-row[aria-pressed=true]{background:#1a2841;border-color:#53617f;box-shadow:inset 3px 0 0 var(--event-color)}
+.event-row:focus-visible{outline-offset:-2px}
+.event-icon{width:34px;height:34px;display:grid;place-items:center;border-radius:9px;border:1px solid color-mix(in srgb,var(--event-color) 60%,#30405e);background:#17243a;color:var(--event-color);font:750 17px/1 var(--mono)}
+.row-info{min-width:0;display:block}
+.row-repo{font-weight:650;font-size:13px;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row-type{display:block;color:var(--event-color);font-size:12px;margin-top:2px}
+.row-date{font-size:11px;color:var(--muted);font-family:var(--mono);text-align:right;white-space:nowrap}
+.empty-list{padding:21px 12px 35px;color:var(--muted);font-size:13px}
+.foot{display:flex;justify-content:space-between;gap:25px;align-items:flex-start;color:var(--muted);font-size:12px;max-width:100%;margin:19px 2px 0}
+.foot p{margin:0;max-width:90ch}
+.foot .hint{white-space:nowrap;color:#b9c6e0;font-family:var(--mono);font-size:11px}
+.noscript{margin:16px 0;padding:15px;border:1px solid var(--amber);border-radius:10px;color:var(--amber);background:#19233a}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.stage{max-width:610px}.event-list{max-height:420px}.inspector{min-height:0}.foot{flex-wrap:wrap}.foot .hint{white-space:normal}.selected-fields{grid-template-columns:1fr 1fr}}
+@media(max-width:570px){.shell{padding-top:22px}.brand-mark{width:43px;height:43px;flex-basis:43px}.brand{gap:10px}header{align-items:flex-start;flex-direction:column;gap:16px;margin-bottom:17px}.header-actions{justify-content:flex-start;width:100%}.statusbar{grid-template-columns:1fr 1fr}.status-cell{padding:12px 13px}.status-cell:first-child{grid-column:1/-1;border-bottom:1px solid var(--line)}.status-cell:nth-child(2){border-left:0}.status-cell .v{font-size:12px}.region-head{padding:19px 16px 0}.figure{padding:0 5px 17px}.figure-info{margin-left:11px;margin-right:11px;flex-wrap:wrap;padding-top:13px}.chart-panel h2{font-size:19px}.core{width:26%}.legend{padding:14px 16px 17px;gap:8px 13px}.selected{padding:19px 16px}.list-head{padding:16px 16px 10px}.event-list{padding:0 8px 10px}.event-row{gap:9px;padding:10px 8px}.row-date{font-size:10px}.footer{font-size:11px}.marker{height:35px;width:35px}.marker:before{inset:5px}}
+@media(max-width:355px){.marker{width:30px;height:30px}.marker:before{inset:4px}.selected-fields{grid-template-columns:1fr}.row-date{font-size:10px}.row-repo{font-size:12px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.sweep{display:none!important;animation:none!important}.marker:before,.event-row{transition:none}}
+@media(forced-colors:active){.status-dot,.legend-dot,.marker:before{border:1px solid ButtonText}.marker[aria-pressed=true]:before,.event-row[aria-pressed=true]{border:3px solid Highlight}.sweep{display:none}.core{border:1px solid CanvasText}}
+</style>
+</head>
+<body>
+<a class="skip" href="#events-heading">Skip to event list</a>
+<main class="shell" id="main">
+  <header>
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div><h1>Activity Orbit</h1><p class="subtitle">Public GitHub activity for <span class="handle">@Kadiwalhussain</span></p></div>
+    </div>
+    <div class="header-actions">
+      <button type="button" class="control" id="motion" aria-pressed="false" disabled><span class="icon" aria-hidden="true">Ⅱ</span><span id="motion-label">Pause animation</span></button>
+      <button type="button" class="control primary" id="refresh" disabled><span class="icon" aria-hidden="true">↻</span> Refresh</button>
+    </div>
+  </header>
+
+  <section class="statusbar" aria-label="Connection and update status">
+    <div class="status-cell">
+      <span class="k">GitHub connection</span>
+      <div class="v status-text" role="status" aria-live="polite" aria-atomic="true"><span id="state-dot" class="status-dot" data-state="idle" aria-hidden="true"></span><span id="status-text">Not checked</span></div>
+      <span id="state-detail">Waiting to check the public events endpoint.</span>
+    </div>
+    <div class="status-cell"><span class="k">Last successful update</span><time class="v" id="last-check">Not yet</time></div>
+    <div class="status-cell"><span class="k">Next automatic check</span><span class="v" id="next-check">Not yet scheduled</span></div>
+  </section>
+
+  <noscript><div class="noscript">JavaScript is required to request GitHub’s public events and select events. No data has been loaded.</div></noscript>
+
+  <div class="layout">
+    <section class="region chart-panel" aria-labelledby="orbit-heading">
+      <div class="region-head">
+        <div><h2 id="orbit-heading">Event constellation</h2><p class="section-note" id="orbit-help">Select a marker to inspect it. Use arrow keys within the orbit, or use the event list.</p></div>
+      </div>
+      <figure class="figure" aria-labelledby="orbit-heading" aria-describedby="orbit-help orbit-caption">
+        <div class="stage" id="stage" data-motion="on">
+          <div class="axis" aria-hidden="true"></div>
+          <div class="ring ghost" aria-hidden="true"></div><div class="ring outer" aria-hidden="true"></div><div class="ring mid" aria-hidden="true"></div><div class="ring inner" aria-hidden="true"></div>
+          <div class="sweep" aria-hidden="true"></div>
+          <div class="core" aria-hidden="true"><div class="core-value" id="core-value">—</div><div class="core-label" id="core-label">Public events</div></div>
+          <div class="orbit-markers" id="markers" role="group" aria-label="Event markers, newest first"></div>
+        </div>
+        <figcaption class="figure-info" id="orbit-caption"><span class="depth-key"><i aria-hidden="true"></i><i aria-hidden="true"></i><i aria-hidden="true"></i> Newest inside, earlier outside</span><span>Each marker is one returned event</span></figcaption>
+      </figure>
+      <div class="legend" aria-label="Event category legend">
+        <span class="legend-title">Event types</span>
+        <span class="legend-item code"><span class="legend-dot" aria-hidden="true">↗</span> Code</span>
+        <span class="legend-item review"><span class="legend-dot" aria-hidden="true">⇄</span> Pull requests &amp; reviews</span>
+        <span class="legend-item issue"><span class="legend-dot" aria-hidden="true">!</span> Issues &amp; comments</span>
+        <span class="legend-item create"><span class="legend-dot" aria-hidden="true">+</span> Repo &amp; release</span>
+        <span class="legend-item other"><span class="legend-dot" aria-hidden="true">·</span> Other</span>
+      </div>
+    </section>
+
+    <aside class="region inspector" aria-label="Event inspector and list">
+      <div class="selected" id="inspector" aria-live="polite" aria-atomic="true">
+        <p class="selected-kicker" id="selected-kicker">Selected event</p>
+        <p class="selected-name" id="selected-name">No event selected</p>
+        <dl class="selected-fields">
+          <div><dt>Event type</dt><dd id="selected-category">—</dd></div>
+          <div><dt>Event date · local time</dt><dd><time id="selected-time">—</time></dd></div>
+        </dl>
+      </div>
+      <div class="list-head"><h2 id="events-heading" tabindex="-1">Recent events</h2><span class="count-label" id="list-count">—</span></div>
+      <ul class="event-list" id="event-list" aria-labelledby="events-heading"><li class="empty-list">No GitHub events have been loaded yet.</li></ul>
+    </aside>
+  </div>
+
+  <footer class="foot">
+    <p>Source: GitHub’s public events API. Displays up to 36 recent returned events, not a complete contribution history. GitHub may deliver events with a delay; the animated scan does not indicate new activity. Refreshes are at least five minutes apart and may be delayed by API limits. The last result is cached locally when browser storage is available.</p>
+    <span class="hint">No sign-in · No tracking</span>
+  </footer>
+</main>
+<script>
+(() => {
+  'use strict';
+  const API = 'https://api.github.com/users/Kadiwalhussain/events/public?per_page=36&page=1';
+  const LIMIT = 36, MIN_INTERVAL = 5 * 60 * 1000, RATE_FALLBACK = 15 * 60 * 1000;
+  const KEY = 'activity-orbit:Kadiwalhussain:v1';
+  const $ = id => document.getElementById(id);
+  const ui = {
+    refresh:$('refresh'),motion:$('motion'),motionLabel:$('motion-label'),stage:$('stage'),
+    status:$('status-text'),dot:$('state-dot'),detail:$('state-detail'),last:$('last-check'),next:$('next-check'),
+    markers:$('markers'),list:$('event-list'),count:$('list-count'),coreValue:$('core-value'),coreLabel:$('core-label'),
+    selectedKicker:$('selected-kicker'),selectedName:$('selected-name'),selectedType:$('selected-category'),selectedTime:$('selected-time')
+  };
+  const el = (tag, className, content) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (content !== undefined) node.textContent = content;
+    return node;
+  };
+  const fullDate = new Intl.DateTimeFormat(undefined,{year:'numeric',month:'short',day:'numeric',hour:'numeric',minute:'2-digit',timeZoneName:'short'});
+  const shortDate = new Intl.DateTimeFormat(undefined,{month:'short',day:'numeric'});
+  const formatDate = value => fullDate.format(new Date(value));
+  const isTime = value => typeof value === 'number' && Number.isFinite(value) && value > 0 && value < 8640000000000000;
+  function timeElement(node, value, empty) {
+    if (!isTime(value)) { node.textContent = empty; node.removeAttribute('datetime'); node.removeAttribute('title'); return; }
+    const date = new Date(value);
+    node.textContent = formatDate(value); node.dateTime = date.toISOString(); node.title = date.toISOString();
+  }
+  const TYPES = {
+    PushEvent:['Push','code','↗'],
+    PullRequestEvent:['Pull request','review','⇄'],
+    PullRequestReviewEvent:['Pull request review','review','⇄'],
+    PullRequestReviewCommentEvent:['Pull request review comment','review','⇄'],
+    PullRequestReviewThreadEvent:['Pull request review thread','review','⇄'],
+    IssuesEvent:['Issue','issue','!'],
+    IssueCommentEvent:['Issue comment','issue','!'],
+    CommitCommentEvent:['Commit comment','issue','!'],
+    CreateEvent:['Create ref or repository','create','+'],
+    DeleteEvent:['Delete ref','create','+'],
+    ReleaseEvent:['Release','create','+'],
+    ForkEvent:['Fork','create','+'],
+    PublicEvent:['Make repository public','create','+'],
+    WatchEvent:['Star','other','·'],
+    MemberEvent:['Repository member','other','·'],
+    GollumEvent:['Wiki update','other','·'],
+    DiscussionEvent:['Discussion','issue','!'],
+    DiscussionCommentEvent:['Discussion comment','issue','!'],
+    SponsorshipEvent:['Sponsorship','other','·']
+  };
+  function typeInfo(type) {
+    if (Object.prototype.hasOwnProperty.call(TYPES,type)) return TYPES[type];
+    const raw = type.replace(/Event$/,'').replace(/([a-z0-9])([A-Z])/g,'$1 $2').trim();
+    return [raw || 'Unknown event','other','·'];
+  }
+  function normalize(raw) {
+    if (!raw || typeof raw !== 'object' || raw.public === false) return null;
+    const id = typeof raw.id === 'string' || typeof raw.id === 'number' ? String(raw.id) : '';
+    const repo = typeof raw.repo?.name === 'string' ? raw.repo.name : (typeof raw.repo === 'string' ? raw.repo : '');
+    const type = typeof raw.type === 'string' ? raw.type : '';
+    const date = isTime(raw.date) ? raw.date : Date.parse(raw.created_at);
+    if (!id || !repo || !type || !isTime(date)) return null;
+    return {id:id.slice(0,128),repo:repo.slice(0,300),type:type.slice(0,100),date};
+  }
+  function eventsFrom(raw) {
+    const seen = new Set(), events = [];
+    for (const item of raw) {
+      const event = normalize(item);
+      if (!event || seen.has(event.id)) continue;
+      seen.add(event.id); events.push(event);
+    }
+    return events.sort((a,b)=>b.date-a.date || a.id.localeCompare(b.id)).slice(0,LIMIT);
+  }
+  const initial = () => ({events:[],lastSuccess:0,nextAllowed:0,lastAttempt:0,updatedAt:0,outcome:'idle',skipped:0});
+  const validOutcomes = new Set(['idle','loading','success','empty','rate','error','blocked','timeout','offline']);
+  function readStore() {
+    try {
+      const data = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (!data || data.version !== 1) return null;
+      return {
+        events:eventsFrom(Array.isArray(data.events)?data.events:[]),
+        lastSuccess:isTime(data.lastSuccess)?data.lastSuccess:0,
+        nextAllowed:isTime(data.nextAllowed)?data.nextAllowed:0,
+        lastAttempt:isTime(data.lastAttempt)?data.lastAttempt:0,
+        updatedAt:isTime(data.updatedAt)?data.updatedAt:0,
+        outcome:validOutcomes.has(data.outcome)?data.outcome:'idle',
+        skipped:Number.isInteger(data.skipped)&&data.skipped>=0?Math.min(data.skipped,100):0
+      };
+    } catch { return null; }
+  }
+  let model = readStore() || initial(), busy = false, starting = false, selectedId = null, markerButtons = [], listButtons = [], renderedSignature = null;
+  let refreshTimer = null, clockTimer = null, paused = false;
+  const motionQuery = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function save() {
+    model.updatedAt = Date.now();
+    try { localStorage.setItem(KEY,JSON.stringify({...model,version:1})); } catch { /* private browsing or file storage can be unavailable */ }
+  }
+  function syncStore() {
+    if (busy) return;
+    const stored = readStore();
+    if (!stored) return;
+    if (stored.updatedAt > model.updatedAt || stored.lastAttempt > model.lastAttempt) {
+      const old = model;
+      model = stored;
+      model.nextAllowed = Math.max(stored.nextAllowed,old.nextAllowed);
+      if (old.lastSuccess > stored.lastSuccess) {
+        model.events = old.events; model.lastSuccess = old.lastSuccess; model.skipped = old.skipped;
+      }
+    }
+  }
+  function online() { return navigator.onLine !== false; }
+  function renderMotion() {
+    const reduce = motionQuery.matches;
+    ui.stage.dataset.motion = paused || reduce || document.hidden ? 'off' : 'on';
+    ui.motion.disabled = reduce;
+    ui.motion.setAttribute('aria-pressed',String(paused || reduce));
+    ui.motionLabel.textContent = reduce ? 'Motion reduced' : paused ? 'Resume animation' : 'Pause animation';
+    ui.motion.firstElementChild.textContent = paused || reduce ? '▷' : 'Ⅱ';
+    ui.motion.title = reduce ? 'Your device requests reduced motion.' : '';
+  }
+  function duration(ms) {
+    const seconds = Math.max(0,Math.ceil(ms/1000));
+    const hours = Math.floor(seconds/3600), minutes = Math.floor(seconds%3600/60), rest = seconds%60;
+    return hours ? hours+'h '+minutes+'m' : minutes ? minutes+'m '+String(rest).padStart(2,'0')+'s' : rest+'s';
+  }
+  function renderMeta() {
+    let key = busy ? 'loading' : !online() ? 'offline' : model.outcome;
+    if (key === 'loading' && !busy) key = 'idle';
+    if (key === 'offline' && online()) key = 'reconnected';
+    const retained = model.lastSuccess ? ' Showing the last successful result.' : '';
+    const states = {
+      idle:['Waiting to check',model.lastAttempt?'A recent request started; the refresh interval is being respected.':'The first check will start when the page is visible.'],
+      loading:['Checking GitHub…','Requesting recent public events.'+retained],
+      success:['GitHub check successful','The latest returned public events are displayed.'+(model.skipped?' Some invalid or duplicate records were omitted.':'')],
+      empty:['No recent public events','GitHub returned no events in this response. This does not mean zero contributions.'],
+      rate:['GitHub rate limit reached','The next attempt is delayed to respect the limit.'+retained],
+      offline:['Offline','The browser reports no network connection.'+retained],
+      reconnected:['Connection restored','Waiting until the next allowed GitHub check.'+retained],
+      error:['Could not reach GitHub','The request failed or the response was invalid.'+retained],
+      blocked:['GitHub refused the request','Access was refused or the public endpoint is unavailable.'+retained],
+      timeout:['GitHub request timed out','No response was received within 20 seconds.'+retained]
+    };
+    const [title,detail] = states[key] || states.idle;
+    if (ui.status.textContent !== title) ui.status.textContent = title;
+    if (ui.detail.textContent !== detail) ui.detail.textContent = detail;
+    ui.dot.dataset.state = key==='blocked'||key==='timeout'?'error':key;
+    timeElement(ui.last,model.lastSuccess,'Not yet');
+    const wait = model.nextAllowed-Date.now();
+    ui.next.textContent = busy?'Checking now…':!online()?'When online + eligible':document.hidden?'When tab is visible':wait>0?'In '+duration(wait):'Ready';
+    ui.refresh.disabled = busy || starting || !online() || wait>0 || document.hidden;
+    ui.refresh.title = wait>0 ? 'Refresh available after '+duration(wait) : '';
+  }
+  function addGlyph(parent, info, className) {
+    const glyph = el('span',className,info[2]); glyph.setAttribute('aria-hidden','true'); parent.append(glyph);
+    return glyph;
+  }
+  function selectEvent(id, focusMarker=false) {
+    if (!model.events.some(e=>e.id===id)) return;
+    selectedId=id;
+    renderSelection();
+    if (focusMarker) markerButtons.find(button=>button.dataset.id===id)?.focus({preventScroll:true});
+  }
+  function renderSelection() {
+    const selected = model.events.find(e=>e.id===selectedId);
+    for (const button of markerButtons) {
+      const active = button.dataset.id===selectedId;
+      button.setAttribute('aria-pressed',String(active)); button.tabIndex=active?0:-1;
+    }
+    for (const button of listButtons) button.setAttribute('aria-pressed',String(button.dataset.id===selectedId));
+    if (!selected) {
+      ui.selectedKicker.textContent='Selected event'; ui.selectedName.textContent='No event selected';
+      ui.selectedType.textContent='—'; ui.selectedType.className=''; timeElement(ui.selectedTime,0,'—'); return;
+    }
+    const info=typeInfo(selected.type), index=model.events.findIndex(e=>e.id===selectedId);
+    ui.selectedKicker.textContent='Selected event · '+(index+1)+' of '+model.events.length;
+    ui.selectedName.textContent=selected.repo;
+    ui.selectedType.className=info[1];
+    ui.selectedType.replaceChildren();
+    addGlyph(ui.selectedType,info,'legend-dot');
+    const label=el('span','',info[0]); label.append(el('span','raw-type',selected.type)); ui.selectedType.append(label);
+    timeElement(ui.selectedTime,selected.date,'—');
+  }
+  function ringPoint(index) {
+    const groups=[{start:0,count:8,radius:20,phase:-90},{start:8,count:12,radius:30.5,phase:-75},{start:20,count:16,radius:41,phase:-90}];
+    const group=groups.find(g=>index>=g.start&&index<g.start+g.count) || groups[2];
+    const angle=(group.phase+(index-group.start)*360/group.count)*Math.PI/180;
+    return {x:50+group.radius*Math.cos(angle),y:50+group.radius*Math.sin(angle)};
+  }
+  function renderEvents(force=false) {
+    const signature=JSON.stringify([model.events,model.lastSuccess>0]);
+    if (!force && signature===renderedSignature) return;
+    const oldFocus=document.activeElement;
+    const focusId=oldFocus?.dataset?.id;
+    const focusKind=oldFocus?.classList?.contains('marker')?'marker':oldFocus?.classList?.contains('event-row')?'row':null;
+    renderedSignature=signature;
+    if (!model.events.some(e=>e.id===selectedId)) selectedId=model.events[0]?.id||null;
+    ui.markers.replaceChildren();ui.list.replaceChildren();markerButtons=[];listButtons=[];
+    ui.coreValue.textContent=model.lastSuccess?String(model.events.length):'—';
+    ui.coreLabel.textContent=model.events.length?'Public events':model.lastSuccess?'No events':'Public events';
+    ui.count.textContent=model.lastSuccess?model.events.length+' shown':'—';
+    if (!model.events.length) {
+      ui.list.append(el('li','empty-list',model.lastSuccess?'No events were returned. A future check may find new public activity.':'No GitHub events have been loaded yet.'));
+      renderSelection(); return;
+    }
+    model.events.forEach((event,index)=>{
+      const info=typeInfo(event.type), p=ringPoint(index);
+      const marker=el('button','marker '+info[1]);
+      marker.type='button';marker.dataset.id=event.id;marker.style.left=p.x+'%';marker.style.top=p.y+'%';
+      marker.setAttribute('aria-label','Event '+(index+1)+': '+info[0]+', '+event.repo+', '+formatDate(event.date));
+      marker.title=info[0]+' · '+event.repo+' · '+formatDate(event.date);
+      addGlyph(marker,info,'marker-glyph');marker.addEventListener('click',()=>selectEvent(event.id));
+      marker.addEventListener('keydown',e=>{
+        let nextIndex=index;
+        if (e.key==='ArrowRight'||e.key==='ArrowDown') nextIndex=(index+1)%model.events.length;
+        else if (e.key==='ArrowLeft'||e.key==='ArrowUp') nextIndex=(index+model.events.length-1)%model.events.length;
+        else if (e.key==='Home') nextIndex=0;
+        else if (e.key==='End') nextIndex=model.events.length-1;
+        else return;
+        e.preventDefault(); selectEvent(model.events[nextIndex].id,true);
+      });
+      ui.markers.append(marker);markerButtons.push(marker);
+      const item=el('li'), button=el('button','event-row '+info[1]);
+      button.type='button';button.dataset.id=event.id;
+      button.setAttribute('aria-label',info[0]+', '+event.repo+', '+formatDate(event.date));
+      addGlyph(button,info,'event-icon');
+      const rowInfo=el('span','row-info');
+      rowInfo.append(el('span','row-repo',event.repo),el('span','row-type',info[0]));
+      const date=el('time','row-date',shortDate.format(new Date(event.date)));date.dateTime=new Date(event.date).toISOString();date.title=formatDate(event.date);
+      button.append(rowInfo,date);button.addEventListener('click',()=>selectEvent(event.id));
+      item.append(button);ui.list.append(item);listButtons.push(button);
+    });
+    renderSelection();
+    if (focusKind) {
+      const buttons=focusKind==='marker'?markerButtons:listButtons;
+      (buttons.find(b=>b.dataset.id===focusId)||buttons.find(b=>b.dataset.id===selectedId))?.focus({preventScroll:true});
+    }
+  }
+  function renderAll() { renderEvents(); renderMeta(); }
+  function retryAfter(value, now) {
+    if (!value) return 0;
+    if (/^\d+(\.\d+)?$/.test(value.trim())) return now+Number(value)*1000;
+    const parsed=Date.parse(value); return Number.isFinite(parsed)?parsed:0;
+  }
+  function respectHeaders(response) {
+    const now=Date.now(), seconds=Number(response.headers.get('X-Poll-Interval'));
+    if (Number.isFinite(seconds)&&seconds>0) model.nextAllowed=Math.max(model.nextAllowed,now+seconds*1000);
+    const backoff=retryAfter(response.headers.get('Retry-After'),now);
+    if (isTime(backoff)) model.nextAllowed=Math.max(model.nextAllowed,backoff);
+    const remaining=response.headers.get('X-RateLimit-Remaining');
+    const reset=Number(response.headers.get('X-RateLimit-Reset'))*1000;
+    if (remaining!==null&&remaining.trim()==='0'&&isTime(reset)) model.nextAllowed=Math.max(model.nextAllowed,reset+1000);
+  }
+  async function perform() {
+    syncStore();
+    if (busy||!online()||document.hidden||Date.now()<model.nextAllowed) { renderAll(); return; }
+    busy=true;
+    model.lastAttempt=Date.now(); model.nextAllowed=model.lastAttempt+MIN_INTERVAL;model.outcome='loading';save();renderMeta();
+    const controller=new AbortController();
+    const timeout=setTimeout(()=>controller.abort(),20000);
+    try {
+      const response=await fetch(API,{
+        method:'GET',headers:{Accept:'application/vnd.github+json'},credentials:'omit',
+        redirect:'error',cache:'no-store',referrerPolicy:'no-referrer',signal:controller.signal
+      });
+      respectHeaders(response);
+      if (!response.ok) {
+        let message='';
+        try { const body=await response.json(); message=typeof body?.message==='string'?body.message:''; } catch { /* status is still reliable */ }
+        const limited=response.status===429 || (response.status===403 && (
+          response.headers.get('X-RateLimit-Remaining')==='0' ||
+          !!response.headers.get('Retry-After') || /rate limit|abuse/i.test(message)
+        ));
+        if (limited) {
+          model.outcome='rate';
+          // If GitHub supplies no usable deadline, choose a conservative 15-minute backoff.
+          const now=Date.now(), remaining=response.headers.get('X-RateLimit-Remaining');
+          const reset=Number(response.headers.get('X-RateLimit-Reset'))*1000;
+          const retry=retryAfter(response.headers.get('Retry-After'),now);
+          const usable=retry>now || (remaining==='0'&&reset>now);
+          if (!usable) model.nextAllowed=Math.max(model.nextAllowed,now+RATE_FALLBACK);
+        } else model.outcome=[401,403,404,410].includes(response.status)?'blocked':'error';
+        return;
+      }
+      const raw=await response.json();
+      if (!Array.isArray(raw)) throw new Error('Expected a public events array');
+      const events=eventsFrom(raw);
+      if (raw.length&&events.length===0) throw new Error('No valid events in a nonempty response');
+      model.events=events; model.lastSuccess=Date.now();model.skipped=Math.max(0,raw.length-events.length);
+      model.outcome=events.length?'success':'empty';
+    } catch(error) {
+      model.outcome=!online()?'offline':error?.name==='AbortError'?'timeout':'error';
+    } finally {
+      clearTimeout(timeout); busy=false; save(); renderAll();
+    }
+  }
+  async function check() {
+    if (starting||busy) return;
+    syncStore();
+    if (!online()||document.hidden||Date.now()<model.nextAllowed) { renderAll();schedule();return; }
+    starting=true; renderMeta();
+    try {
+      // When available, a browser lock prevents concurrent polling by two open tabs.
+      if (navigator.locks?.request) {
+        let called=false;
+        try {
+          await navigator.locks.request(KEY,{ifAvailable:true},async lock=>{
+            called=true;
+            if (lock) await perform();
+          });
+        } catch { if(!called) await perform(); }
+      } else await perform();
+    } finally {
+      starting=false; syncStore();renderAll();schedule();
+    }
+  }
+  function schedule() {
+    clearTimeout(refreshTimer);refreshTimer=null;
+    if (!online()||document.hidden||busy||starting) return;
+    const wait=model.nextAllowed-Date.now();
+    // A competing tab may hold the lock briefly. Never spin a busy retry loop.
+    refreshTimer=setTimeout(check,Math.min(2147483647,Math.max(wait,1000)));
+  }
+  function wake() { syncStore();renderAll();renderMotion();if(online()&&!document.hidden&&Date.now()>=model.nextAllowed) check();else schedule(); }
+  ui.refresh.addEventListener('click',check);
+  ui.motion.addEventListener('click',()=>{paused=!paused;renderMotion();});
+  if (motionQuery.addEventListener) motionQuery.addEventListener('change',renderMotion);
+  else if (motionQuery.addListener) motionQuery.addListener(renderMotion);
+  window.addEventListener('online',wake);
+  window.addEventListener('offline',wake);
+  document.addEventListener('visibilitychange',wake);
+  window.addEventListener('storage',event=>{if(event.key===KEY){syncStore();renderAll();schedule();}});
+  clockTimer=setInterval(()=>{if(!document.hidden) renderMeta();},1000);
+  window.addEventListener('pagehide',()=>{clearTimeout(refreshTimer);clearInterval(clockTimer);});
+  window.addEventListener('pageshow',()=>{clearInterval(clockTimer);clockTimer=setInterval(()=>{if(!document.hidden)renderMeta();},1000);wake();});
+  renderMotion();renderAll();wake();
+})();
+</script>
+</body>
+</html>
